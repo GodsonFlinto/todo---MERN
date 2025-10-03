@@ -1,11 +1,12 @@
 //using express
 const express = require('express')
 const mongoose = require('mongoose')
+const cors = require('cors')
 
 //create an instance of express
 const app = express()
 app.use(express.json())
-
+app.use(cors())
 
 //sample in-memory storage for todo item
 // let todos = []
